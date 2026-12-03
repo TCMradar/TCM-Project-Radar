@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T23:22:10.974003+00:00",
+  "updated": "2026-12-03T04:30:34.911206+00:00",
   "projects": [
     {
       "id": "frieslandcampina-whey",
@@ -509,6 +509,23 @@
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZzFWODVDeEU0b1JyMHRxMnNuWnhBNjNCMFhnUXZIMFYyaHFKdExjYldoYXN3eGIwblR4NWdDT2dnREczOHVGSWZUdVFVRjBlNi1meU0wY0RhRTdkSVhfQnp5a3duWmEzbi1EdFVCT19STktwYjdBMkxLaUo0Vm1QYWpZMFE1T01kWnhkMVJXcHlFeDZ5LUVMOHRGdnUwd1pVVXBiRlNnUjI5Nmx4Z20wbmo5T3Q0Tk1oVng2bE9aTXFHdw?oc=5",
       "published": "Fri, 14 Aug 2026 03:40:10 GMT",
+      "notes": "Automatisch gevonden signaal. Bedrijf, locatie en projectfase moeten nog worden gevalideerd."
+    },
+    {
+      "id": "62148acaf4ec",
+      "title": "Nach Millioneninvestition: Vogtlandmilch wird an Müllermilch verkauft - MDR.de",
+      "company": "Nog te bepalen",
+      "location": "Germany / verify",
+      "country": "DE",
+      "sector": "Food industry",
+      "phase": "Signaal / te verifiëren",
+      "investment_eur": null,
+      "score": 58,
+      "status": "EARLY SIGNAL",
+      "coating_potential": "Te bepalen",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYUdia0pnVFFXY0xrWGZFQVczcEF6MVF3a3lNdHBnYko0c1doREYyaktCR1doNGlkd1lGZldYcG1SOG5tREd5NWluTDlYR0dBZWZ1bUVUMXRMNFBJSWVKQ3plcVJrQ2JTVV9qMHB4NkFaQjBwOW9oc1pPZ1IxVnliRU43cmo4VkZ5ekZ0QVFCN0E1VDhBMUVNYWxwckRkSThWYzNaN1ZON0luVm1xZTNqX1pUaFhoQlVsWEticg?oc=5",
+      "published": "Thu, 12 Nov 2026 08:00:00 GMT",
       "notes": "Automatisch gevonden signaal. Bedrijf, locatie en projectfase moeten nog worden gevalideerd."
     }
   ]
