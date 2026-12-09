@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T16:08:05.406488+00:00",
+  "updated": "2026-12-09T18:37:23.109764+00:00",
   "projects": [
     {
       "id": "frieslandcampina-whey",
@@ -526,6 +526,23 @@
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYUdia0pnVFFXY0xrWGZFQVczcEF6MVF3a3lNdHBnYko0c1doREYyaktCR1doNGlkd1lGZldYcG1SOG5tREd5NWluTDlYR0dBZWZ1bUVUMXRMNFBJSWVKQ3plcVJrQ2JTVV9qMHB4NkFaQjBwOW9oc1pPZ1IxVnliRU43cmo4VkZ5ekZ0QVFCN0E1VDhBMUVNYWxwckRkSThWYzNaN1ZON0luVm1xZTNqX1pUaFhoQlVsWEticg?oc=5",
       "published": "Thu, 12 Nov 2026 08:00:00 GMT",
+      "notes": "Automatisch gevonden signaal. Bedrijf, locatie en projectfase moeten nog worden gevalideerd."
+    },
+    {
+      "id": "6677e12f7447",
+      "title": "Essity investeert ruim 30 miljoen euro in nieuwe productielijn Gennep en creëert 20 tot 30 banen - Head Topics",
+      "company": "Nog te bepalen",
+      "location": "Netherlands / verify",
+      "country": "NL",
+      "sector": "Food industry",
+      "phase": "Signaal / te verifiëren",
+      "investment_eur": null,
+      "score": 58,
+      "status": "EARLY SIGNAL",
+      "coating_potential": "Te bepalen",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTBtNjBUQTFlSjEtOGJxR2JVMUwxTmV1TFRNUDluWmhOcGpibFBvWE9CZVZZcXBrRnJCcFdOcHlvejdDWjNsVDFMSGNCQmU1aVlNZWpPVVpCWHhMZlB4R2FtVFBLdmZ5aHFZMFViVWpvY2VrR3FBYWJHSXVudXZaZ0lySXZGVUllZDMzUlk0d1k3NHlZU1ZUaTJTNVQtZw?oc=5",
+      "published": "Tue, 08 Dec 2026 16:12:00 GMT",
       "notes": "Automatisch gevonden signaal. Bedrijf, locatie en projectfase moeten nog worden gevalideerd."
     }
   ]
