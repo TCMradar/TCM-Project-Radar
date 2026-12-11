@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T20:29:08.346061+00:00",
+  "updated": "2026-12-11T21:37:48.442743+00:00",
   "projects": [
     {
       "id": "frieslandcampina-whey",
@@ -135,6 +135,23 @@
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZzZPMnVuOUxQTTVhUTFfRkxKaUNfQ3lhN3c1NlBGX0NleHBWNVR6V2hDVWhIMWZjMzF2SWd1THZTZzIzejhOSnR6ZTVMcUVOODRtOWV4aXlSZ2VnZlJHeFNrSXo5YngxR3V1c1hJUkRVV21rRzhKODhVX01NTVpFdkZXREFreUpVZm9Pdl9mRnhUSURHY0tqR0V2eFQyZFQ4cUZYNzBrbEFIaWZx?oc=5",
       "published": "Tue, 06 Sep 2022 07:00:00 GMT",
+      "notes": "Automatisch gevonden signaal. Bedrijf, locatie en projectfase moeten nog worden gevalideerd."
+    },
+    {
+      "id": "4a17ad530197",
+      "title": "Rozbudowa i modernizacja fabryki Intersnack w Nysie na ostatniej prostej. Firma podsumowuje 2026 rok i zapowiada ambitne inwestycje na kolejny - infoWire.pl",
+      "company": "Nog te bepalen",
+      "location": "Poland / verify",
+      "country": "PL",
+      "sector": "Food industry",
+      "phase": "Signaal / te verifiëren",
+      "investment_eur": null,
+      "score": 71,
+      "status": "EARLY SIGNAL",
+      "coating_potential": "Te bepalen",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMEczZkRXSkx3RDlicDE4S3RQRktFX1ZJVWN0VlFMMjZOV2d1Q3B5UGMyQXFFUDNSTzE3VkhmSmtIamowdm93eTNKT1NxVXBOanBtcFVhRFZNMjl2MU4tRmNDcUJ0TFczbncxOGMyVVRiYXEzY0FWVDY1cUEwRHQ5em9Pai1Ra0djOFVWaUFVa1Y0VmdScEE?oc=5",
+      "published": "Fri, 11 Dec 2026 12:35:31 GMT",
       "notes": "Automatisch gevonden signaal. Bedrijf, locatie en projectfase moeten nog worden gevalideerd."
     },
     {
