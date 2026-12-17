@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T15:44:01.566312+00:00",
+  "updated": "2026-12-17T11:23:00.674671+00:00",
   "projects": [
     {
       "id": "frieslandcampina-whey",
@@ -577,6 +577,23 @@
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWFNYM2dDV1hMYTFJdi1adVNWQnFJV3F4MVRmUlBXbjdNbTV4Zm15X1FwQU1GTk5zSmxMbFFJQVVDcjlucFFpdDdpb2lob0I5bEFSYkxfWmRHWHREQnhLNmRUb19zdnBQSGVFRThLOV84Z3RLZUxBX3ZvTm9BVkVweVNIYXBQVElSNGF3Sjg5Q3p6VUNPRzQtelAwTmdEbXA2WFVIVjZxS2FsQTFYNGk2WFVKT1hFUQ?oc=5",
       "published": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "notes": "Automatisch gevonden signaal. Bedrijf, locatie en projectfase moeten nog worden gevalideerd."
+    },
+    {
+      "id": "5088ee8f1fb7",
+      "title": "Fińska firma Scanfil rozwija zakład produkcyjny w Sieradzu. Zwiększa też zatrudnienie - Investmap.pl",
+      "company": "Nog te bepalen",
+      "location": "Poland / verify",
+      "country": "PL",
+      "sector": "Food industry",
+      "phase": "Signaal / te verifiëren",
+      "investment_eur": null,
+      "score": 58,
+      "status": "EARLY SIGNAL",
+      "coating_potential": "Te bepalen",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNDVCYWU1aFd1bVdkMVVzbVBaZFpPY001T2J1Q0tsZm8wZ0dqOW1KZ1R6R1RuYjZUWjNuaHF0VHRKTTJTSWYtMk04NnhFT3hubXdDZTVfYTNVZ083OHJMZk9TZEhvaG5pNWNRcmQtdDM1TG5Mem1rYWtYamdOaDI2UkRER2w4SDdfTUdLWXdOaElhb1VoTzZGeGZMeVZGdkowcXl5M3BES1NuQUFYZXgta25Qbw?oc=5",
+      "published": "Mon, 26 Oct 2026 07:00:00 GMT",
       "notes": "Automatisch gevonden signaal. Bedrijf, locatie en projectfase moeten nog worden gevalideerd."
     }
   ]
